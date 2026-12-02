@@ -22,6 +22,7 @@ class InstallerTests(unittest.TestCase):
 
     def invoke(self, *arguments):
         env = {**os.environ, "HOME": str(self.home)}
+        env.pop("CODEX_HOME", None)
         return subprocess.run(
             [sys.executable, str(SCRIPTS / "install.py"), *arguments],
             capture_output=True, text=True, env=env,
@@ -62,6 +63,16 @@ class InstallerTests(unittest.TestCase):
         self.assertEqual([path.read_text() for path in saved], ["feedback"])
         self.assertTrue(destination.is_symlink())
         self.assertFalse((self.home / ".claude").exists())
+
+    def test_keep_preserves_a_personal_legacy_codex_registration(self):
+        legacy = self.home / ".codex/skills/design-engineer"
+        legacy.mkdir(parents=True)
+        (legacy / "SKILL.md").write_text("Personal instructions")
+        result = self.invoke("--skill", "design-engineer", "--existing", "keep")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertFalse((self.home / ".agents/skills/design-engineer").exists())
+        self.assertEqual((legacy / "SKILL.md").read_text(), "Personal instructions")
+        self.assertTrue((self.home / ".claude/skills/design-engineer").is_symlink())
 
     def test_failed_replacement_restores_displaced_directory(self):
         destination = self.home / "example"

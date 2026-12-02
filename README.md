@@ -35,6 +35,8 @@ Existing same-name installations stop the default operation before any links cha
 
 ## Use in an agent
 
+On a Mac with older Codex installations, `--existing keep` also checks for a same-name legacy skill in `$CODEX_HOME/skills` (normally `~/.codex/skills`) before creating a duplicate registration. A different machine can install the public version directly.
+
 | Agent | Personal discovery directory | Example request |
 | --- | --- | --- |
 | Codex | `~/.agents/skills/` | “Use $verify-feature to review the resend flow against these acceptance criteria.” |

@@ -75,10 +75,17 @@ def link_state(destination, source, skill, cache):
 
 def make_plan(roots, chosen, cache, existing):
     plan = []
+    shared_codex = Path.home() / ".agents/skills"
+    codex_home = Path(os.environ.get("CODEX_HOME") or Path.home() / ".codex")
     for root in roots:
         for skill in chosen:
             source = skill.source(cache)
             destination = root / skill.name
+            if existing == "keep" and root == shared_codex and not os.path.lexists(destination):
+                legacy = codex_home / "skills" / skill.name
+                if (legacy / "SKILL.md").is_file() and legacy.resolve() != source.resolve():
+                    plan.append(("keep", legacy, source, skill))
+                    continue
             if root.resolve().is_relative_to(source.resolve()) or source.resolve().is_relative_to(destination):
                 raise ValueError(f"Install destination overlaps source: {destination}")
             action = link_state(destination, source, skill, cache)

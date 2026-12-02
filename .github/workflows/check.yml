@@ -1,0 +1,25 @@
+name: Check skill library
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 14 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python3 scripts/check.py
+      - run: python3 -m unittest discover -s tests -v
+      - run: python3 -m pip install Pillow
+      - run: python3 -m unittest discover -s skills/creative-technology/png-to-accurate-blender/scripts -v
+      - if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python3 scripts/check.py --upstreams

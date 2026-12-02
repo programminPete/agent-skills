@@ -1,0 +1,144 @@
+{
+  "MengTo/Skills": {
+    "revision": "a207db3baf42c07aa13323ee6830da1081da4a24",
+    "skills": {
+      "add-mouse-driven-orbit": "agent-skills/web-design/add-mouse-driven-orbit",
+      "add-shader-cursor-trail": "agent-skills/web-design/add-shader-cursor-trail",
+      "agency-grid-layout-minimal": "agent-skills/web-design/agency-grid-layout-minimal",
+      "ambient-section-particles": "agent-skills/web-design/ambient-section-particles",
+      "animation-on-scroll": "agent-skills/web-design/animation-on-scroll",
+      "animation-systems": "agent-skills/web-design/animation-systems",
+      "atmosphere-background": "agent-skills/web-design/atmosphere-background",
+      "background-grid-webgl": "agent-skills/web-design/background-grid-webgl",
+      "beam-glow-states": "agent-skills/web-design/beam-glow-states",
+      "beautiful-shadows": "agent-skills/web-design/beautiful-shadows",
+      "blue-cloudy-clean-modern": "agent-skills/web-design/blue-cloudy-clean-modern",
+      "blue-laser-clean-glass-layout": "agent-skills/web-design/blue-laser-clean-glass-layout",
+      "book-serif-index": "agent-skills/web-design/book-serif-index",
+      "bright-green-tech-system-webgl": "agent-skills/web-design/bright-green-tech-system-webgl",
+      "build-awwwards-quality-sites": "agent-skills/web-design/build-awwwards-quality-sites",
+      "build-interactive-particle-trail": "agent-skills/web-design/build-interactive-particle-trail",
+      "build-threejs-scroll-worlds": "agent-skills/web-design/build-threejs-scroll-worlds",
+      "build-wireframe-scan-reveal": "agent-skills/web-design/build-wireframe-scan-reveal",
+      "cinematic-gsap-lenis-motion-system": "agent-skills/web-design/cinematic-gsap-lenis-motion-system",
+      "cinematic-scroll-storytelling": "agent-skills/web-design/cinematic-scroll-storytelling",
+      "clean-minimal-beige-light-mode": "agent-skills/web-design/clean-minimal-beige-light-mode",
+      "cobejs": "agent-skills/web-design/cobejs",
+      "company-logos": "agent-skills/web-design/company-logos",
+      "container-lines": "agent-skills/web-design/container-lines",
+      "corner-diagonals": "agent-skills/web-design/corner-diagonals",
+      "corner-lasers": "agent-skills/web-design/corner-lasers",
+      "css-alpha-masking": "agent-skills/web-design/css-alpha-masking",
+      "css-border-gradient": "agent-skills/web-design/css-border-gradient",
+      "dark-blue-contrasting-clean": "agent-skills/web-design/dark-blue-contrasting-clean",
+      "dark-glass-clean-layout": "agent-skills/web-design/dark-glass-clean-layout",
+      "dither-background": "agent-skills/web-design/dither-background",
+      "dither-laser-dark-mode": "agent-skills/web-design/dither-laser-dark-mode",
+      "documentary-brutalist-agency": "agent-skills/web-design/documentary-brutalist-agency",
+      "editorial-portfolio-chapters": "agent-skills/web-design/editorial-portfolio-chapters",
+      "editorial-service-booking": "agent-skills/web-design/editorial-service-booking",
+      "editorial-tech": "agent-skills/web-design/editorial-tech",
+      "falling-leaves": "agent-skills/web-design/falling-leaves",
+      "framed-grid-layout": "agent-skills/web-design/framed-grid-layout",
+      "framed-tech-dark-border-gradient": "agent-skills/web-design/framed-tech-dark-border-gradient",
+      "funky-purple-container-tech": "agent-skills/web-design/funky-purple-container-tech",
+      "glass-dark-mode-clock": "agent-skills/web-design/glass-dark-mode-clock",
+      "glass-dark-ui": "agent-skills/web-design/glass-dark-ui",
+      "globe-gl": "agent-skills/web-design/globe-gl",
+      "globe-particles": "agent-skills/web-design/globe-particles",
+      "gooey-blob-system": "agent-skills/web-design/gooey-blob-system",
+      "gsap": "agent-skills/web-design/gsap",
+      "gsap-scrolltrigger-storytelling": "agent-skills/web-design/gsap-scrolltrigger-storytelling",
+      "high-contrast-skeuomorphic-clean": "agent-skills/web-design/high-contrast-skeuomorphic-clean",
+      "image-first-grid-layout": "agent-skills/web-design/image-first-grid-layout",
+      "landing-page": "agent-skills/web-design/landing-page",
+      "light-mode-paper-technical": "agent-skills/web-design/light-mode-paper-technical",
+      "liquid-metal-border": "agent-skills/web-design/liquid-metal-border",
+      "marquee-loop": "agent-skills/web-design/marquee-loop",
+      "masked-reveal": "agent-skills/web-design/masked-reveal",
+      "matterjs": "agent-skills/web-design/matterjs",
+      "mesh-gradient-dark-blue-clean": "agent-skills/web-design/mesh-gradient-dark-blue-clean",
+      "nested-container-clean-agency": "agent-skills/web-design/nested-container-clean-agency",
+      "nested-container-frames": "agent-skills/web-design/nested-container-frames",
+      "number-details": "agent-skills/web-design/number-details",
+      "operational-enterprise-ai": "agent-skills/web-design/operational-enterprise-ai",
+      "orange-clean-paper-saas": "agent-skills/web-design/orange-clean-paper-saas",
+      "pointer-trail-emitter": "agent-skills/web-design/pointer-trail-emitter",
+      "pricing-page": "agent-skills/web-design/pricing-page",
+      "product-proof-saas": "agent-skills/web-design/product-proof-saas",
+      "progressive-blur": "agent-skills/web-design/progressive-blur",
+      "reveal-hover-effect": "agent-skills/web-design/reveal-hover-effect",
+      "scroll-progress-timeline": "agent-skills/web-design/scroll-progress-timeline",
+      "scroll-scrubbed-visual-sequence": "agent-skills/web-design/scroll-scrubbed-visual-sequence",
+      "scroll-scrubbed-word-reveal": "agent-skills/web-design/scroll-scrubbed-word-reveal",
+      "scroll-world-storytelling": "agent-skills/web-design/scroll-world-storytelling",
+      "shaders-cursor-ripples": "agent-skills/web-design/shaders-cursor-ripples",
+      "skeuomorphic-ui": "agent-skills/web-design/skeuomorphic-ui",
+      "solar-duotone-bold": "agent-skills/web-design/solar-duotone-bold",
+      "split-layout-technical": "agent-skills/web-design/split-layout-technical",
+      "staggered-word-reveal": "agent-skills/web-design/staggered-word-reveal",
+      "tailwindcss": "agent-skills/web-design/tailwindcss",
+      "tech-green-dark-mode-modern": "agent-skills/web-design/tech-green-dark-mode-modern",
+      "technical-wireframe-info-layout": "agent-skills/web-design/technical-wireframe-info-layout",
+      "thinking-orbs": "agent-skills/web-design/thinking-orbs",
+      "threejs": "agent-skills/web-design/threejs",
+      "threejs-landscape": "agent-skills/web-design/threejs-landscape",
+      "threejs-towers": "agent-skills/web-design/threejs-towers",
+      "threejs-weather": "agent-skills/web-design/threejs-weather",
+      "unicorn-studio": "agent-skills/web-design/unicorn-studio",
+      "vantajs": "agent-skills/web-design/vantajs",
+      "webgl-3d-object": "agent-skills/web-design/webgl-3d-object",
+      "webgl-landing-steering": "agent-skills/web-design/webgl-landing-steering",
+      "webgl-laser": "agent-skills/web-design/webgl-laser"
+    }
+  },
+  "achimala/dream-loop": {
+    "revision": "9bddb901f7d071cfefdd21e264267c757177a9df",
+    "skills": {
+      "dream-loop": "."
+    }
+  },
+  "anthropics/skills": {
+    "revision": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "skills": {
+      "frontend-design": "skills/frontend-design"
+    }
+  },
+  "emalorenzo/three-agent-skills": {
+    "revision": "f950f95ae3b13581546e6d6d8b2f88a08eb3e577",
+    "skills": {
+      "r3f-best-practices": "skills/r3f-best-practices",
+      "three-best-practices": "skills/three-best-practices"
+    }
+  },
+  "nicobailon/visual-explainer": {
+    "revision": "916b21212eac7ed002d00ef5dd12695099775521",
+    "skills": {
+      "visual-explainer": "plugins/visual-explainer"
+    }
+  },
+  "supabase/agent-skills": {
+    "revision": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+    "skills": {
+      "supabase-postgres-best-practices": "skills/supabase-postgres-best-practices"
+    }
+  },
+  "vercel-labs/agent-browser": {
+    "revision": "f25c7e6a70c77a511b09ab9339f6a10820e5b59c",
+    "skills": {
+      "dogfood": "skill-data/dogfood"
+    }
+  },
+  "vercel-labs/skills": {
+    "revision": "7887433f15139bd89e23094bcdbda0642805b16b",
+    "skills": {
+      "find-skills": "skills/find-skills"
+    }
+  },
+  "zarazhangrui/frontend-slides": {
+    "revision": "9906a34d640d2111f724544cbc50f7f130569ae1",
+    "skills": {
+      "frontend-slides": "plugins/frontend-slides/skills/frontend-slides"
+    }
+  }
+}

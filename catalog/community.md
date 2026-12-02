@@ -4,6 +4,8 @@ These skills are fetched directly from their publishers at the reviewed commits.
 
 ## MengTo/Skills
 
+These skills are by [Meng To](https://github.com/MengTo/Skills).
+
 - [add-mouse-driven-orbit](https://github.com/MengTo/Skills/tree/a207db3baf42c07aa13323ee6830da1081da4a24/agent-skills/web-design/add-mouse-driven-orbit)
 - [add-shader-cursor-trail](https://github.com/MengTo/Skills/tree/a207db3baf42c07aa13323ee6830da1081da4a24/agent-skills/web-design/add-shader-cursor-trail)
 - [agency-grid-layout-minimal](https://github.com/MengTo/Skills/tree/a207db3baf42c07aa13323ee6830da1081da4a24/agent-skills/web-design/agency-grid-layout-minimal)

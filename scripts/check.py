@@ -15,12 +15,21 @@ def indexes(skills):
     groups = defaultdict(list)
     for skill in skills.values():
         groups[skill.upstream or skill.group].append(skill)
-    own = ["# Original skills", "", "Each link opens the instructions and supporting files for that workflow.", ""]
+    own = [
+        "# Maintained workflows",
+        "",
+        "Each link opens a workflow maintained in this repository. "
+        "See the [source notes](maintenance.md#authorship-and-sources) and "
+        "the [external skills by publisher](community.md).",
+        "",
+    ]
     community = ["# Community skills", "", "These skills are fetched directly from their publishers at the reviewed commits. Each link opens the exact revision selected in this collection.", ""]
     for group, entries in sorted(groups.items()):
         upstream = bool(entries[0].upstream)
         lines = community if upstream else own
         lines.extend([f"## {group if upstream else group.replace('-', ' ').title()}", ""])
+        if group == "MengTo/Skills":
+            lines.extend(["These skills are by [Meng To](https://github.com/MengTo/Skills).", ""])
         for skill in sorted(entries, key=lambda s: s.name):
             if upstream:
                 url = f"https://github.com/{group}/tree/{skill.revision}"
@@ -81,7 +90,7 @@ def main():
     if issues:
         sys.exit("\n".join(issues))
     original = sum(not skill.upstream for skill in skills.values())
-    print(f"Validated {original} original and {len(skills) - original} community skills.")
+    print(f"Validated {original} maintained workflows and {len(skills) - original} external skills.")
 
 
 if __name__ == "__main__":

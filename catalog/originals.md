@@ -1,6 +1,6 @@
-# Original skills
+# Maintained workflows
 
-Each link opens the instructions and supporting files for that workflow.
+Each link opens a workflow maintained in this repository. See the [source notes](maintenance.md#authorship-and-sources) and the [external skills by publisher](community.md).
 
 ## Creative Technology
 
@@ -10,7 +10,6 @@ Each link opens the instructions and supporting files for that workflow.
 - [build-portfolio-world-islands](../skills/creative-technology/build-portfolio-world-islands/SKILL.md) — Build a self-contained 3D portfolio island with a readable silhouette and a predictable runtime export.
 - [build-walkable-level](../skills/creative-technology/build-walkable-level/SKILL.md) — Translate image or text direction into a verified level blockout, then dress and integrate it.
 - [gameplay-pov-concepts](../skills/creative-technology/gameplay-pov-concepts/SKILL.md) — Create concept frames from the player's actual viewpoint and test whether the intended action reads.
-- [map-a-scroll-world](../skills/creative-technology/map-a-scroll-world/SKILL.md) — Translate a narrative or reference sequence into a continuous reversible camera and world plan.
 - [nature-reference-realism](../skills/creative-technology/nature-reference-realism/SKILL.md) — Use natural reference images or footage to diagnose a specific visual failure in a rendered scene.
 - [nebula-lantern](../skills/creative-technology/nebula-lantern/SKILL.md) — Create a soft, interactive reveal of an atmospheric backing image or field.
 - [png-to-accurate-blender](../skills/creative-technology/png-to-accurate-blender/SKILL.md) — Fit a 3D object to a reference image using calibrated projection, silhouettes and repeatable comparisons.
@@ -21,7 +20,6 @@ Each link opens the instructions and supporting files for that workflow.
 
 ## Design
 
-- [art-direct-a-website](../skills/design/art-direct-a-website/SKILL.md) — Translate an established brand or an original site brief into a concrete, testable visual direction.
 - [brainstorm-experience](../skills/design/brainstorm-experience/SKILL.md) — Compare several experience directions for an unsettled interaction, scene or sequence.
 - [brand-led-site-discovery](../skills/design/brand-led-site-discovery/SKILL.md) — Identify recognizable traits and useful redesign directions for an existing business website.
 - [design-engineer](../skills/design/design-engineer/SKILL.md) — Build or refine runnable UI against an existing product design, including motion and interaction detail.

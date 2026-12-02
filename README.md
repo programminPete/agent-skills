@@ -14,9 +14,11 @@ Reusable workflows for building products, designing interfaces, working with 3D 
 | [Media](skills/media) | Screen capture, mockup animation, frame inspection and showcase videos |
 | [Community skills](catalog/community.md) | Selected upstream techniques linked to their original publishers and exact revisions |
 
-Browse the [full index of original skills](catalog/originals.md). Each original workflow has its own `SKILL.md` and loads any supporting references on demand.
+Browse the [workflows maintained here](catalog/originals.md). Each has its own `SKILL.md` and loads supporting references on demand.
 
-Original skills and tooling are available under the [MIT license](LICENSE). Community skills are fetched from their publishers and keep their original terms.
+The optional community catalog links to external work, including web design techniques by [Meng To](https://github.com/MengTo/Skills). Selecting one downloads the publisher's version into an ignored local cache. [Authorship and sources](catalog/maintenance.md#authorship-and-sources)
+
+The workflows and tooling maintained here use the [MIT license](LICENSE). External skills keep their publishers' licenses.
 
 ## Install
 
@@ -29,7 +31,7 @@ python3 scripts/install.py --skill verify-feature --dry-run
 python3 scripts/install.py --skill verify-feature
 ```
 
-To install all original workflows, use `python3 scripts/install.py --agent both`. To include all pinned community skills, add `--with-upstream`. To select a single community skill, pass its name with `--skill`. The first installation of a publisher's skills requires network access. Subsequent runs reuse the pinned checkout in the ignored `.cache/upstreams/` directory. Source links and publisher terms are in the community catalog. Some workflows require additional tools such as Blender, FFmpeg or an authorized browser.
+To install the workflows maintained here, use `python3 scripts/install.py --agent both`. Add `--with-upstream` to include all pinned community skills, or pass a name with `--skill` to select just one. The first installation from a publisher needs network access. Subsequent runs reuse the pinned checkout in `.cache/upstreams/`. Some workflows require additional tools such as Blender, FFmpeg or an authorized browser.
 
 Existing same-name installations stop the default operation before any links change. Choose `--existing keep` to retain them, or `--existing backup` to move conflicts to a separate run directory under `~/.local/state/agent-skills/backups/` before replacing them. The backup tree mirrors original absolute paths beneath the run directory. To restore a skill, remove its installed link and move its backed-up entry back to its original location. Relative links regain their original meaning at that location.
 
@@ -51,7 +53,7 @@ The workflows use the tools available in the current session and follow the proj
 ```sh
 git pull --ff-only
 python3 scripts/check.py
-python3 scripts/install.py --agent both --with-upstream --existing keep
+python3 scripts/install.py --agent both --existing keep
 ```
 
-Original skills already linked to the checkout follow edits immediately. Rerunning the installer adds new selections and updates its pinned community links. To check publishers for newer revisions, run `python3 scripts/check.py --upstreams`. The [maintenance guide](catalog/maintenance.md) covers feedback, behavioral trials, update review and client compatibility.
+Linked workflows follow edits immediately. To refresh external skills, repeat your original selection with `--skill` or `--with-upstream`. To check for newer publisher revisions, run `python3 scripts/check.py --upstreams`. The [maintenance guide](catalog/maintenance.md) covers feedback, behavioral trials, update review and client compatibility.

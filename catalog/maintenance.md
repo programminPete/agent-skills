@@ -1,5 +1,20 @@
 # Maintaining the collection
 
+## Authorship and sources
+
+The workflows under `skills/` are maintained here. The [community index](community.md) links to the publisher and the selected revision for each external skill. The installer downloads external content only when selected. Keep its cache out of Git.
+
+Meng To's work informed the design practice behind this collection. Two earlier summaries grew out of local adaptations of his work and were retired on December 2, 2026. Use the publisher's workflows directly.
+
+| Retired summary | Workflow by Meng To |
+| --- | --- |
+| `art-direct-a-website` | [build-awwwards-quality-sites](https://github.com/MengTo/Skills/tree/a207db3baf42c07aa13323ee6830da1081da4a24/agent-skills/web-design/build-awwwards-quality-sites) |
+| `map-a-scroll-world` | [build-threejs-scroll-worlds](https://github.com/MengTo/Skills/tree/a207db3baf42c07aa13323ee6830da1081da4a24/agent-skills/web-design/build-threejs-scroll-worlds) |
+
+Before adding a skill, compare its decisions, examples and helpers with the sources that informed it. If it just restates another author's workflow, link to their version. Credit specific influences wherever the remaining work builds on them.
+
+Run `python3 scripts/check_overlap.py` to check against the entire pinned Meng To repository. It compares file hashes and flags runs of 24 or more matching words in Markdown and Python after normalizing case and punctuation. This requires network access. A match warrants inspection. Paraphrases and shared design ideas still need human review.
+
 ## Improve a workflow from feedback
 
 Capture the user's request, what actually happened, and the observable result they expected. Convert any private example into synthetic inputs before committing it here. Put the correction in the narrowest skill that owns the decision. Keep host permissions, agent names, model IDs and one project's approval process out of a general workflow unless they are a genuine dependency.
